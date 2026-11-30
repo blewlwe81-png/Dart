@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_bg">#18221E</color>
+    <color name="bg_light">#E6EBE5</color>
+    <color name="bg_dark">#18221E</color>
+    <color name="surface_light">#F7F8F4</color>
+    <color name="surface_dark">#212D28</color>
+</resources>
